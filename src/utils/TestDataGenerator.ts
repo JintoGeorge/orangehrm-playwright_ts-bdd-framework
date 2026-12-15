@@ -1,3 +1,5 @@
+//terminal command - npm install @faker-js/faker --save-dev
+
 //this class is used to generate random data for testing purposes.
 //import faker library to generate random data - https://fakerjs.dev/api/
 import { faker } from '@faker-js/faker';

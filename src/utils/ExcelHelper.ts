@@ -1,3 +1,5 @@
+//Terminal command - npm install xlsx
+
 import * as fs from 'fs';
 import * as path from 'path';
 import * as EXCEL from 'xlsx';
